@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "youtubetotext": {
+      "url": "https://api.youtubetotext.ai/mcp"
+    }
+  }
+}
