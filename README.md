@@ -104,6 +104,8 @@ Up to 25 public videos per playlist. The assistant first shows what will be queu
 | `get_playlist` | Lists the public videos in a playlist (max 25) and the minutes the whole playlist needs. | No |
 | `transcribe_playlist` | Starts one job per video in a playlist. | Yes, uses minutes |
 | `get_batch` | Reads the status of every job in a playlist batch. | No |
+| `list_transcriptions` | Lists your jobs, newest first, without their text. Filter by video link or title. | No |
+| `get_usage` | Shows the minutes your account has left, your plan and when the minutes renew. | No |
 
 Jobs run in the background. A tool that starts a job returns a job id, and the assistant checks `get_transcription` until the job is done. Longer videos take longer.
 
